@@ -29,7 +29,7 @@ export default function RootLayout({ children }) {
             <div><div className="logo light"><i>OB</i><span>{SITE.short}<small>Healthcare Pvt. Ltd.</small></span></div><p>A pharmaceutical company focused on ophthalmic care, {SITE.tagline.toLowerCase()}.</p></div>
             <div><h4>Products</h4>{CATS.map((c) => <Link key={c.slug} href={`/products/#${c.slug}`}>{c.title}</Link>)}</div>
             <div><h4>Company</h4><Link href="/about/">About us</Link><Link href="/products/">All products</Link><Link href="/contact/">Contact</Link></div>
-            <div><h4>Contact</h4><a href={tel()}>{SITE.phone}</a><a href={`mailto:${SITE.email}`}>{SITE.email}</a><span>{SITE.address}</span></div>
+           <div><h4>Contact</h4><a href={tel()}>{SITE.phone}</a><a href={`mailto:${SITE.email}`}>{SITE.email}</a><span>{SITE.address}</span><span>{SITE.hours}</span></div>
           </div>
           <div className="wrap legal"><p>Product information on this website is intended for healthcare professionals. Prescription medicines should be used only on the advice of a registered medical practitioner.</p><p>© 2026 {SITE.name}. All rights reserved.</p></div>
         </footer>
